@@ -1,0 +1,370 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+body {
+    background-color: gainsboro;
+}
+
+.box {
+    margin: 0 auto;
+    width: 1000px;
+    height: 1835px;
+}
+
+.color {
+    background-color: white;
+}
+
+.top {
+    margin: 0 auto;
+    width: 100%;
+    height: 80px;
+
+}
+
+.center {
+    width: 1000px;
+    margin: auto;
+}
+
+.top1 {
+    height: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.nav {
+    width: 1000px;
+    height: 750px;
+    background-image: url(b.jpg);
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+
+.nav .block {
+    width: 225px;
+    height: 400px;
+
+}
+
+.nav .block .text {
+
+    height: 130px;
+    width: 224px;
+
+    border-right: 1px rgb(85, 84, 84) solid;
+
+}
+
+.round {
+    font-size: 40px;
+    color: rgb(43, 193, 143);
+    margin: 40px auto;
+    width: 100px;
+    height: 100px;
+    line-height: 100px;
+    text-align: center;
+    border: 2px rgb(43, 193, 143) solid;
+    border-radius: 50px;
+}
+
+.margintop {
+    width: 1000px;
+    margin-top: 15px;
+}
+
+.course {
+    width: 1000px;
+    height: 360px;
+}
+
+.love {
+    width: 1000px;
+    height: 410px;
+    z-index: -2;
+}
+
+.tuichu {
+    position: relative;
+    left: 1000px;
+    transform: translateX(-100%);
+    width: 100px;
+    height: 40px;
+    background-color: rgb(6, 142, 96);
+    line-height: 40px;
+    text-align: center;
+
+}
+
+
+.tuichu a {
+    color: aliceblue;
+}
+
+.touxiang {
+    position: relative;
+    left: 740px;
+    width: 45px;
+    height: 45px;
+    border-radius: 22.5px;
+    border: 1px black solid;
+
+}
+
+.xueer {
+    background-image: url(a.png);
+    background-repeat: no-repeat;
+    background-size: 40px;
+    position: relative;
+    right: 145px;
+    width: 100px;
+    height: 40px;
+    /* background-color: aquamarine; */
+    line-height: 35px;
+    text-align: end;
+    font-size: 30px;
+    color: rgb(43, 193, 143);
+}
+
+.topa {
+
+    position: relative;
+    right: 75px;
+
+    height: 72px;
+    line-height: 72px;
+}
+
+
+
+.topa:hover {
+    border-top: 7px red solid;
+    border-bottom: 7px transparent solid;
+}
+
+.topb {
+    margin-left: 70px;
+}
+
+.search {
+
+    width: 330px;
+    height: 35px;
+    border: 2px red solid;
+    margin-left: 40px;
+    text-wrap: nowrap;
+
+}
+
+.search input[type="text"] {
+    border: transparent;
+    width: 250px;
+    height: 35px;
+    outline: none;
+}
+
+.search1 {
+    width: 78px;
+    height: 35px;
+    background-color: red;
+    border: none;
+}
+
+ul {
+
+    width: 100px;
+    margin: auto;
+    display: block;
+    text-wrap: nowrap;
+
+}
+
+li {
+
+
+    color: rgb(35, 34, 34);
+
+}
+
+li span {
+    display: block;
+
+    font-size: smaller;
+    color: gray;
+    text-align: left;
+
+}
+
+ul a:hover li {
+    color: red;
+}
+
+ul a:hover span {
+    color: red;
+}
+
+.round1 {
+    font-weight: 100;
+    font-size: 50px;
+    color: rgb(43, 193, 143);
+    margin: 20px auto;
+    width: 30px;
+    height: 30px;
+    line-height: 25px;
+    text-align: center;
+    border: 2px rgb(43, 193, 143) solid;
+    border-radius: 50px;
+}
+
+.topic {
+
+    width: 100%;
+    height: 95px;
+
+}
+
+.topic .course1 {
+    font-weight: 600;
+    text-align: center;
+    font-size: larger;
+    padding-top: 35px;
+    /* line-height: 95px; */
+    color: grey;
+    margin: auto;
+}
+
+.topic .course2 {
+    font-weight: 600;
+    font-size: 12px;
+    color: rgb(43, 193, 143);
+    text-align: center;
+}
+
+
+.grid {
+
+    display: grid;
+    margin: auto;
+    width: 700px;
+    height: 216px;
+    margin-top: 20px;
+    grid-template-columns: repeat(5, 1fr);
+
+}
+
+.grid div {
+    margin-left: -3px;
+    margin-top: -3px;
+}
+
+.grid div:nth-child(even) {
+    line-height: 108px;
+    text-align: center;
+    font-size: 55px;
+    color: red;
+    text-decoration: underline;
+
+    padding-bottom: 10px;
+
+}
+
+
+
+.grid div:nth-child(odd) {
+
+    border: 3px rgb(43, 193, 143) solid;
+    text-align: center;
+
+}
+
+.grid div ul {
+    line-height: 80px;
+}
+
+.grid div ul li {
+    text-align: center;
+    width: 100px;
+    color: gray;
+    height: 23.33px;
+    list-style: none;
+}
+
+.grid div:nth-child(odd):hover {
+    background-color: rgb(43, 193, 143);
+
+}
+
+.love1 {
+    font-weight: 600;
+    text-align: center;
+    font-size: larger;
+    padding-top: 35px;
+
+    color: grey;
+    margin: auto;
+}
+
+.love2 {
+    font-weight: 600;
+    font-size: 12px;
+    color: rgb(43, 193, 143);
+    text-align: center;
+}
+
+.flex {
+    position: relative;
+    display: flex;
+    margin: 65px auto;
+    width: 745px;
+    height: 110px;
+    justify-content: space-between;
+    z-index: 1;
+}
+
+.flex div {
+    position: relative;
+    width: 178px;
+    height: 110px;
+    color: rgba(255, 255, 255, 0.7);
+    background-color: rgb(219, 99, 99);
+    text-align: center;
+}
+
+h2 {
+    font-weight: 300;
+    font-size: 20PX;
+    margin-top: 25px;
+}
+
+.flex div::before {
+    content: '';
+    display: block;
+    width: 70px;
+    height: 35px;
+    background-color: aqua;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-35px);
+    z-index: -1;
+    background-image: url(c.png);
+    background-size: 70px;
+    background-repeat: no-repeat;
+    transition: all 0.5s;
+}
+
+.flex div:hover {
+    background-color: rgb(208, 53, 53);
+}
+
+.flex div:hover::before {
+    transform: translate(-35px, -35px);
+}
